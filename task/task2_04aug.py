@@ -1,4 +1,4 @@
-<!-- find data type --> 
+# find data type
 a = 25
 b = 25.5
 c = "Twenty Five"
