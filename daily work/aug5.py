@@ -1,8 +1,10 @@
-# f = 10.0
-# print(type(f))
-varname = input("MSG on console")
-number1 = input("Enter a number = ")
-print(number1)
-print(type(number1))
-print(id(number1))
-# note - input function always accept strin data
+# num = 123
+# b =10
+# res1 = num//b
+# res2 = num%b
+# print(res1)
+# print(res2)
+
+
+
+    
